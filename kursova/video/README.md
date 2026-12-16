@@ -10,3 +10,5 @@
 | Прогін 2 (тиждень 9) | |
 | Працюючий прогін (тиждень 13) | |
 | Повний прогін місії (тиждень 17) | |
+
+https://drive.google.com/file/d/1E2r7yUnXTdmUHuEJS7mXZAAStaPzz04Q/view?usp=drive_link
