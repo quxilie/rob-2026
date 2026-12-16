@@ -1,6 +1,7 @@
 # Код керування
 
 Сюди складати код, який іде в додаток Б.
+
 #!/usr/bin/env python3
 import time
 import math
